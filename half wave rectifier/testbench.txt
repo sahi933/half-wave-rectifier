@@ -1,0 +1,31 @@
+`timescale 1ns/1ps
+
+module half_wave_rectifier_tb;
+
+    reg signed [7:0] Vin;
+    wire signed [7:0] Vout;
+
+    half_wave_rectifier uut (
+        .Vin(Vin),
+        .Vout(Vout)
+    );
+
+    initial begin
+
+        $monitor("Time=%0t | Vin=%d | Vout=%d",
+                 $time, Vin, Vout);
+
+        Vin = 0;   #10;
+        Vin = 2;   #10;
+        Vin = 5;   #10;
+        Vin = 3;   #10;
+        Vin = 0;   #10;
+        Vin = -3;  #10;
+        Vin = -5;  #10;
+        Vin = -2;  #10;
+        Vin = 0;   #10;
+
+        $finish;
+    end
+
+endmodule

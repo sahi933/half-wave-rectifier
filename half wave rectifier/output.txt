@@ -1,0 +1,11 @@
+HALF WAVE RECTIFIER SIMULATION OUTPUT
+
+Time=0  | Vin=  0 | Vout=  0
+Time=10 | Vin=  2 | Vout=  2
+Time=20 | Vin=  5 | Vout=  5
+Time=30 | Vin=  3 | Vout=  3
+Time=40 | Vin=  0 | Vout=  0
+Time=50 | Vin= -3 | Vout=  0
+Time=60 | Vin= -5 | Vout=  0
+Time=70 | Vin= -2 | Vout=  0
+Time=80 | Vin=  0 | Vout=  0

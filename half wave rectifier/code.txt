@@ -1,0 +1,13 @@
+module half_wave_rectifier (
+    input  signed [7:0] Vin,
+    output reg signed [7:0] Vout
+);
+
+always @(*) begin
+    if (Vin > 0)
+        Vout = Vin;
+    else
+        Vout = 0;
+end
+
+endmodule
